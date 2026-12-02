@@ -22,7 +22,7 @@
 
 # CELL ********************
 
-print("Version 1")
+print("Version 2")
 df = spark.sql("SHOW TABLES")
 display(df)
 
